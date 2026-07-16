@@ -1,0 +1,60 @@
+commands:
+  - cmd: "Uptime"
+    command: "uptime"
+
+  - cmd: "Disk Free with Type"
+    command: "df -hT | grep -v tmpfs | sort"
+
+  - cmd: "Kernel Information"
+    command: "uname -a"
+
+  - cmd: "Kernel Release"
+    command: "uname -r"
+
+  - cmd: "System Release"
+    command: "cat /etc/system-release"
+
+  - cmd: "Fstab"
+    command: "cat /etc/fstab"
+
+  - cmd: "Hosts"
+    command: "cat /etc/hosts"
+
+  - cmd: "List Block Devices"
+    command: "lsblk"
+
+  - cmd: "Mounted Filesystems"
+    command: "mount"
+
+  - cmd: "Network Interfaces"
+    command: "ip addr show"
+
+  - cmd: "Route Show"
+    command: "ip route show"
+
+  - cmd: "Network Configuration"
+    command: "ifconfig -a"
+
+  - cmd: "Physical Volumes"
+    command: "pvs"
+
+  - cmd: "Logical Volumes"
+    command: "lvs"
+
+  - cmd: "Volume Groups"
+    command: "vgs"
+
+  - cmd: "FDISK"
+    command: "fdisk -l"
+
+  - cmd: "Postfix Status"
+    command: "systemctl status postfix"
+
+  - cmd: "Firewalld Status"
+    command: "systemctl status firewalld"
+
+  - cmd: "Netstat Status"
+    command: "netstat -nr"
+
+  - cmd: "Route Status"
+    command: "route -n"
